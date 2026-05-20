@@ -1,0 +1,149 @@
+
+        :root {
+            --verde-esmeralda: #2E7D32;
+            --amarillo: #FFC107;
+            --amarillo-oro: #FFB300;
+            --cafe-oscuro: #66534c;
+            --cafe-medio: #8D6E63;
+            --cafe-claro: #D7CCC8;
+            --blanco: #FFFFFF;
+            --gris-claro: #FAFAFA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--blanco);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            color: var(--cafe-oscuro);
+        }
+
+        .register-container {
+            background: var(--blanco);
+            border-radius: 24px;
+            width: 100%;
+            max-width: 600px;               /* mismo ancho que login para consistencia */
+            box-shadow: 0 15px 50px rgba(102,83,76,0.15);
+            overflow: hidden;
+            border: 1px solid var(--cafe-claro);
+        }
+
+        .header-green {
+            background: var(--verde-esmeralda);
+            color: white;
+            padding: 4.5rem 3rem 3rem;
+            text-align: center;
+        }
+
+        .header-green h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+            line-height: 1.1;
+        }
+
+        .header-green p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        .form-body {
+            padding: 3.5rem 4rem 4.5rem;   /* más espacio lateral → campos largos sin corte */
+        }
+
+        .form-group {
+            margin-bottom: 2.8rem;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.9rem;
+            font-weight: 600;
+            font-size: 1.15rem;
+            color: var(--cafe-oscuro);
+        }
+
+        input, select {
+            width: 100%;
+            padding: 1.4rem 1.5rem 1.4rem 4rem;
+            border: 2px solid var(--cafe-claro);
+            border-radius: 12px;
+            font-size: 1.15rem;
+            background: white;
+            transition: all 0.25s;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--verde-esmeralda);
+            box-shadow: 0 0 0 5px rgba(46,125,50,0.12);
+            outline: none;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 1.4rem;
+            top: 3.3rem;
+            color: var(--cafe-medio);
+            font-size: 1.5rem;
+        }
+
+        input:focus + .input-icon,
+        select:focus + .input-icon {
+            color: var(--verde-esmeralda);
+        }
+
+        .btn-register {
+            background: linear-gradient(90deg, var(--amarillo) 0%, var(--amarillo-oro) 100%);
+            color: var(--cafe-oscuro);
+            border: none;
+            width: 100%;
+            padding: 1.5rem;
+            border-radius: 12px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 2rem;
+            transition: all 0.3s;
+            box-shadow: 0 8px 25px rgba(255,193,7,0.35);
+        }
+
+        .btn-register:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(255,193,7,0.5);
+        }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 2.5rem;
+            font-size: 1.05rem;
+            color: var(--cafe-medio);
+        }
+
+        .footer-text a {
+            color: var(--verde-esmeralda);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .footer-text a:hover {
+            text-decoration: underline;
+        }
+
+        .mensaje {
+            text-align: center;
+            font-size: 1.25rem;
+            margin: 1.5rem 0;
+            color: var(--verde-esmeralda);
+            font-weight: 600;
+        }
+
